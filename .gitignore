@@ -1,0 +1,6 @@
+*.pbo
+*.pbo.bisign
+@BNBLootMarker/
+.vs/
+.vscode/
+Thumbs.db
