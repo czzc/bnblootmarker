@@ -84,13 +84,7 @@ modded class eAIBase
         // generate one internally - turns out passing m_BNBLootMarkerUID
         // directly trips the script compiler. We'll pull the generated
         // UID out of the returned marker object below.
-        ExpansionMarkerData marker = markerModule.CreateServerMarker(
-            markerName,
-            "Skull 3",
-            GetPosition(),
-            markerColor,
-            true
-        );
+        ExpansionMarkerData marker = markerModule.CreateServerMarker(markerName, "Skull 3", GetPosition(), markerColor, true);
         
         // If creation failed (server has Expansion server markers disabled,
         // settings broken, etc.), bail without setting our UID.
