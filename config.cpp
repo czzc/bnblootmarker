@@ -23,7 +23,7 @@ class CfgMods
 		credits="Bad News Bears (cazzac)";
 		author="cazzac";
 		authorID="0";
-		version="0.1.0";
+		version="0.1.1";
 		extra=0;
 		type="mod";
 		hideName=0;

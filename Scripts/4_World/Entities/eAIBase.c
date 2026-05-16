@@ -17,6 +17,7 @@ modded class eAIBase
     // Stored on the entity itself so lifetime is automatically tied to
     // the corpse. No global state map to maintain.
     protected string m_BNBLootMarkerUID = "";
+    static const ref array<string> IGNORED_SLOTS = {"LeftHand", "RightHand"};
     
     // -----------------------------------------------------------------
     // EEKilled - this AI just died.
@@ -117,6 +118,15 @@ modded class eAIBase
         
         if (!GetGame().IsServer())
             return;
+
+        // On death, enemies drop the gun they're currently holding - which causes a false
+        // loot event and would remove the marker almost instantly
+        foreach (string slot : IGNORED_SLOTS) {
+            if (slot == slot_name) {
+                Print("[BNBLootMarker] Found an ignored slot - not removing marker");
+                return; 
+            }
+        }
         
         // Only act on the first detach. After we clear the UID below,
         // subsequent loot operations are no-ops on this corpse.
