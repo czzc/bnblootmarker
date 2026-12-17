@@ -20,8 +20,8 @@ class CfgMods
 	{
 		dir="BNBLootMarker";
 		name="BNB Loot Marker";
-		credits="Bad News Bears (cazzac)";
-		author="cazzac";
+		credits="Bad News Bears (czzc)";
+		author="czzc";
 		authorID="0";
 		version="0.1.1";
 		extra=0;

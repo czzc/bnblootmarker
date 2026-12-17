@@ -106,7 +106,7 @@ is public because why not, but:
 - **No warranty.** It works on my server. If it doesn't work on yours, you
   get to keep all the pieces. PRs welcome if you debug something interesting.
 - **Credit if you extend.** Fork freely, but please leave attribution to
-  cazzac in the source.
+  czzc in the source.
 - **Consider upstreaming.** If you add a feature that's broadly useful (config
   files, more icons, party visibility filters, kill stats, whatever), open a
   PR back here. I'll probably merge it. I'm pretty chill about it.
